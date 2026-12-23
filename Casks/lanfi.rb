@@ -5,7 +5,9 @@ cask "lanfi" do
   url "https://github.com/zheltukheen/wifa/releases/download/v#{version}/LanFi-#{version}.dmg"
   name "LanFi"
   desc "Native Wi-Fi analyzer with quality, channel and security diagnostics"
-  homepage "https://github.com/zheltukheen/wifa"
+  homepage "https://github.com/zheltukheen/lanfi"
+
+  disable! date: "2026-12-23", because: "this tap is retired; run brew tap zheltukheen/lanfi https://github.com/zheltukheen/lanfi and brew install --cask lanfi"
 
   livecheck do
     url :url
@@ -16,8 +18,7 @@ cask "lanfi" do
 
   zap trash: [
     "~/Library/Application Support/LanFi",
-    "~/Library/Application Support/WiFA",
-    "~/Library/Preferences/ru.zheltukheen.WiFA.plist",
-    "~/Library/Caches/ru.zheltukheen.WiFA",
+    "~/Library/Preferences/ru.zheltukheen.LanFi.plist",
+    "~/Library/Caches/ru.zheltukheen.LanFi",
   ]
 end
