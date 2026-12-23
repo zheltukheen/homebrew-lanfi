@@ -1,12 +1,16 @@
-# Homebrew tap for LanFi
+# Homebrew tap for LanFi (retired)
 
-Native macOS Wi-Fi analyzer with quality scoring, channel recommendations,
-security audit, protocol blocks and network diagnostics.
+This tap is retired. It still names the old `wifa` repository, and its cask is
+disabled. Install LanFi from the main repository instead:
 
 ```bash
-brew tap zheltukheen/lanfi
+brew untap zheltukheen/lanfi
+brew tap zheltukheen/lanfi https://github.com/zheltukheen/lanfi
+brew trust zheltukheen/lanfi
 brew install --cask lanfi
 ```
 
-The cask is updated from LanFi GitHub Releases. Source:
-<https://github.com/zheltukheen/wifa>.
+Install notes: <https://github.com/zheltukheen/lanfi#install>
+
+The cask is updated on every release in
+<https://github.com/zheltukheen/lanfi/blob/main/Casks/lanfi.rb>.
